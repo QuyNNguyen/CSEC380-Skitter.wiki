@@ -10,8 +10,8 @@ below is an explanation of each function as well as how to use it.
 ### register
 This function handles the registration of a new Skitter user. Only users with a valid RIT account or that meet special criteria can register with skitter. 
 
-To use this do the following...
-
 ### login
+This function handles the authenticating the credentials of a Skitter user.
 
 ### isAuthenticated
+This function verifies that the current session is valid and belongs to the user.
