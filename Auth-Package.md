@@ -14,7 +14,8 @@ This function handles the registration of a new Skitter user. Only users with a 
 This function handles the authenticating the credentials of a Skitter user.
 
 Parameters: eml - The email of the user
-:: passwd - The users password
+
+::passwd - The users password
 
 Returns: String
 
