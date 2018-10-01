@@ -6,3 +6,5 @@ To use Skitter, dowload the repo and run the following command
 `docker-compose up --build`
 
 [Auth Package](https://github.com/QuyNNguyen/CSEC380-Skitter/wiki/Auth-Package)
+
+[Testing Page](https://travis-ci.org/QuyNNguyen/CSEC380-Skitter)
