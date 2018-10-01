@@ -7,8 +7,12 @@ communication with the server is handled through http requests. There are three 
 # Functions
 below is an explanation of each function as well as how to use it.
 
+***
+
 ### register
 This function handles the registration of a new Skitter user. Only users with a valid RIT account or that meet special criteria can register with skitter. 
+
+***
 
 ### login
 This function handles the authenticating the credentials of a Skitter user.
@@ -21,12 +25,12 @@ passwd - The users password
 
 **Returns**: String
 
+The returned string will be one of three responses:
+* success - credentials validated
+* login failed - credentials were incorrect
+* register - user does not have a skitter account (to be removed as this enables user enumeration)
 
-
-The returned string will be one of three response:
-* success
-* login failed
-* register
+***
 
 ### isAuthenticated
 This function verifies that the current session is valid and belongs to the user.
